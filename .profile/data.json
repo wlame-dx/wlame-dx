@@ -1,5 +1,5 @@
 {
- "key": "cafa60a1",
+ "key": "954cba00",
  "stars": 0,
  "contributions": 59,
  "repos": 10,
@@ -119,9 +119,13 @@
    {
     "c": 0,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
